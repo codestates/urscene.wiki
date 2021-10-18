@@ -1,1 +1,1 @@
-https://github.com/codestates/MuggerBar/wiki)
+https://github.com/codestates/MuggerBar/wiki
