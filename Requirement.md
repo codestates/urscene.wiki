@@ -1,5 +1,3 @@
-# 프로젝트 요구사항
-
 ## Bare minimum requirements
 - 공통
   - 페이지, 컴포넌트, 모달창 직접 구현(라이브러리 사용 x)
