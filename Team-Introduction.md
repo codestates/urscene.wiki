@@ -1,135 +1,102 @@
-<h1> 어떤 일을 하였나요?  </h1>
-토글을 클릭해주세요! 
-<br>
-<br>
-<br>
-<details>
-<summary>강석호</summary>
-<ul>
-<li><a href=https://github.com/kangseokho><img src=https://img.shields.io/badge/Github-kangseokho-181717?style=for-the-badge&logo=GitHub/></a></li>
-  <li>Position: Back-End </li>
-  <li>Stack: NODE js, EXPRESS, MYSql, Sequelize </li>
-  <li><span>Contributions</span>
-    <ul>
-      <li>
-    <strong>Basic</strong>
-    <ul>
-      <li>아이디어 기획</li>
-      <li>프로젝트 전체적인 흐름 및 태스크 관리</li>
-      <li>전체적인 앱 디자인 및 figma 작업</li>
-      <li>스플래시 스크린 디자인 및 구현</li>
-      </li>
-    </ul>
-<ul>
-<li>
-    <strong>Front</strong>
-    <ul>
-      <li>친구 목록 페이지 구현</li>
-      <li>친구 검색 페이지 구현</li>
-      <li>검색창 소문자 기능</li>
-      <li>친구 목록에서 검색, 스토리보드 페이지 Redirect</li>
-      <li>Camera 기록창 placeholder</li>
-    </ul>
-  </li>  
-</ul>
-<ul>
-<li>
-    <strong>Back</strong>
-    <ul>
-      <li>유저 컨트롤러</li>
-      <li>로그인 기능</li>
-      <li>회원가입 기능</li>
-      <li>로그아웃 기능</li>
-    </ul>
-  </li>  
-</ul>
-</details>
-<br>
-<details>
-<summary>이상헌</summary>
-<ul>
-<li>
-<a href=https://github.com/LeeSangHeon86><img src=https://img.shields.io/badge/Github-LeeSangHeon86-181717?style=for-the-badge&logo=GitHub/></a></li>
-  <li>Position: Back-End </li>
-  <li>Stack</li>
-<p> NODE js, EXPRESS, MYSql, Sequelize </p>
-  <li><span>Contributions</span>
-    <ul>
-      <li> 서버 사이드(All)</li>
-      <li> DB 다이어그램 구성 </li>
-      <li> MYSql-Sequelize-CLI 구성</li>
-      <li> 레시피 컨트롤러(사진 업로드, 사진 삭제, 스토리보드 요청, 사진 설명 업데이트)</li>
-    </ul>
-</details>
-<br>
-<details>
-<summary>임송하</summary>
-<ul>
-<li><a href=https://github.com/dddtttt000><img src=https://img.shields.io/badge/Github-dddtttt000-181717?style=for-the-badge&logo=GitHub/></a></li>
-  <li>Position: Front-End</li>
-  <li>Stack: React Native, React Navigation, React(Hook) Typescript</li>
-  <li><span>Contributions</span>
-    <ul>
-      <li>
-    <strong>초기 지도 구현</strong>
-    <ul>
-      <li>사용자 위치기반 Geolocation</li>
-      <li>사용자 위치에 대한 마커 표시</li>
-      <li>현재 위치 마커에 대한 description 마커표시</li>
-      <li>사용자 이미지 마커 구현</li>
-      </li>
-    </ul>
-  </li>
-      <ul>
-      <li>
-    <strong>설정 페이지 구현</strong>
-    <ul>
-      <li>how to use, team 소개, app정보 구현</li>
-      <li>Overlay Modal을 통한 app 사용법 적용</li>
-      <li>Meet our Crew 구성</li>
-      </li>
-    </ul>
-      <li>Q & A 부분, 사용자의 이메일 전송기능</li>
-      <li>사진 공유기능 </li>
-      <li>친구리스트 구현</li>
-    </ol>
-</ul>
-</details>
-<br>
+## Contributors
+ 
+|<img src="https://avatars.githubusercontent.com/u/79883861?v=4" width="200px" height="200px">|<img src="" width="200px" height="200px">|<img src="" width="200px" height="200px">| <img src="" width="200px" height="200px"> |
+| ----| ---- | ---- | ---- |
+|[usreon](https://github.com/usreon)|[findmytrueself](https://github.com/findmytrueself)| [aaron-93](https://github.com/aaron-93)|[Han SeongMin](https://github.com/ElleryVernon) |
 
-<details>
-<summary>손연주</summary>
-<ul>
-  <li><a href=https://github.com/cho-hyeonjin><img src=https://img.shields.io/badge/Github-HyeonJinCho-181717?style=for-the-badge&logo=GitHub/></a> 
- </li>
-  <li>Position : Front-End</li>
-  <li>Stack : react, html, css </li>
-  <li><span>Contributions</span>
-<ul>
-  <li>
-    <strong>Main Page</strong>
-    <ul>
-      <li>페이지 구조 구현</li>
-      <li>컴포넌트 연결</li>
-      <li>초기css 작성</li>
-    </ul>
-  <li> 
-    <strong>Posting Page</strong>
-    <ul>
-      <li>페이지 구조 구현</li>
-      <li>컴포넌트 연결</li>
-      <li>외부 API(CKEditor) 연결</li>
-    </ul>
-  </li>
 
-  <li>
-    <strong>Components</strong>
-        <ul>
-          <li>mainNav, PostingNav, MainSearch, MainContentsBox  컴포넌트</li>
-           - 구조 구현<br/>
-           - 초기 css 작성
-          <li>MainContent, Summary, Footer 컴포넌트</li>
-           - 구조 구현
-        </ul>
-  </li>
+
+### 손연주
+- Position : Back-end
+- Stack : express, node.js, mongoose, mongoDB, mongoDB Atlas
+<details>
+<summary> Work </summary> 
+<div markdown="1"> 
+
+### Common 
+
+- API 문서 작성
+- BackEnd & 전체 SR 정리
+
+### Server 
+
++ Contributions
+  - 포스트 상태에 따른 status code 구상
+  - 새로운 포스트 게시 요청 구현
+  - 등록한 포스트 삭제 요청 구현
+  - 등록한 포스트 수정 요청 구현
+  - 개별 기고글 확인하는 정보 요청 구현
+  - 전체 기고글 정보 요청 구현
+
+### DB 
++ MongoDB Atlas 연결 : 개발용
++ DB Schema 설계 
++ DB Models 생성 
+
+</div>
 </details>
+
+
+
+### 강석호
+- Position : Front-end
+- Stack : React.js, styled-components, react-router-dom, axios
+<details>
+<summary> Work </summary> 
+<div markdown="1">  
+1. 로그인모달 디자인 및 기능 
+2. 회원가입모달 디자인 및 기능 
+3. 마이페이지 -> 회원정보 수정 페이지 및 기능
+4. 랜딩페이지 수정
+</div>
+</details>
+
+
+
+
+### 임송하
+- Position : Front-end
+- Stack : React.js, Styled-components, react-router-dom, axios
+<details>
+<summary> Work </summary> 
+<div markdown="1">
+
+### Common 
+  - 아이디어 구상
+  - 와이어프레임, 워크 플로우 작성
+  - 깃허브 프로젝트 레포지토리 관리
+
+### Client
+
++ Contributions
+  - 유저 상태 및 권한에 따른 랜딩페이지 랜더링 상태 디자인 / 구현
+  - Restricted Router를 활용하여 유저 로그인 상태 및 권한에 따른 페이지 접근 관리
+  - 로그인 기능/ 모달창 플로우 수정
+  - 작성된 모든 포스팅 가공하여 렌딩페이지에 랜더링
+  - 로딩 상태에 따른 스피너 제작
+
+</div>
+</details>
+
+
+
+### 이상헌
+- Position : Back-end
+- Stack : express, node.js, mongoDB, mongoose, JWT, Jest
+<details>
+<summary> Work </summary> 
+<div markdown="1"> 
+
+### Common 
+
+- API 문서 작성
+- BackEnd & 전체 SR 정리
+
+### Server 
++ Contributions
+  - 로그인 기능
+  - 로그아웃 기능
+  - 회원가입 기능
+  - 회원탈퇴 기능
+... (15줄 남음)
+
