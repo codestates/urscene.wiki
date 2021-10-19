@@ -81,22 +81,14 @@
 
 
 ### 이상헌
-- Position : Back-end
-- Stack : express, node.js, mongoDB, mongoose, JWT, Jest
+- Position : Front-end
+- Stack : express, node.js, JWT, React, React-router-dom
 <details>
 <summary> Work </summary> 
 <div markdown="1"> 
 
 ### Common 
+- SR 기획
 
-- API 문서 작성
-- BackEnd & 전체 SR 정리
-
-### Server 
-+ Contributions
-  - 로그인 기능
-  - 로그아웃 기능
-  - 회원가입 기능
-  - 회원탈퇴 기능
-... (15줄 남음)
-
+### Client 
+- 
