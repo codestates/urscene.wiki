@@ -1,1 +1,1 @@
- 
+[https://dbdiagram.io/d/616f67cc6239e14647788848](DB스키마)
