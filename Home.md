@@ -8,8 +8,9 @@
  - 추천 수에 따라 인기 갤러리를 확인하실 수 있습니다. 
 
 ## LOGO
-![logo](https://user-images.githubusercontent.com/79240270/136352271-750f6b72-e5ff-46c7-9e98-68635a631688.png)
-- 추후 교체 -
+
+<img width="240" alt="LOG2" src="https://user-images.githubusercontent.com/79240270/138110759-a56dc90f-9d75-4134-b6d5-ced86428d328.png">
+<img width="240" alt="LOGO" src="https://user-images.githubusercontent.com/79240270/138110424-75cd4b70-594e-4c76-b2ef-ba8995c5919c.png">
 
 ## About
  같은 영화를 보면서도 나만의 인상 깊었던 장면이 있으신가요?
