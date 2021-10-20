@@ -1,1 +1,1 @@
-[https://muggerbar.gitbook.io/muggerbar-0/](DB스키마)
+[https://dbdiagram.io/d/616f67cc6239e14647788848](DB스키마)
