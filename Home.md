@@ -7,5 +7,6 @@
 
 ## LOGO
 ![logo](https://user-images.githubusercontent.com/79240270/136352271-750f6b72-e5ff-46c7-9e98-68635a631688.png)
+- 추후 교체 -
 
 ## About
