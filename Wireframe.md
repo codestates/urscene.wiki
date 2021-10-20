@@ -22,7 +22,7 @@
 ![장면 작성 페이지](https://user-images.githubusercontent.com/81817983/138100446-fc7c369d-6e7d-46d3-a2d4-d59c76c0f7b9.png)
 ![갤러리작성 페이지](https://user-images.githubusercontent.com/81817983/138100324-9f14ba8e-16b3-44d5-ae26-970396dd9b0a.png)
 ![마이갤러리](https://user-images.githubusercontent.com/81817983/138100492-9d2ec3c1-39e9-41d2-92f8-15a6f459d869.png)
-![나의장면 상세페이지 - 여기 수정 필요](https://user-images.githubusercontent.com/81817983/138100426-3186d4b9-48c5-4b97-8f0c-5445456f37b1.png)
+![나의장면 상세페이지 - 여기 수정 필요](https://user-images.githubusercontent.com/79240270/138106842-3f8a64e9-b842-4379-8bdb-2e922bd750ff.png)
 ![갤러리 상세 갤러리 클릭 시 보이는화면](https://user-images.githubusercontent.com/81817983/138100357-3b8a5c81-bf31-4ae4-ba5c-2b7a33c498f4.png)
 ![갤러리 상세 페이지 수정버튼 클릭 시](https://user-images.githubusercontent.com/81817983/138100333-e8c97d17-2e71-4310-a619-07cbf765408e.png)
 ![회원가입 페이지](https://user-images.githubusercontent.com/81817983/138100556-9f3c36e7-7a33-4b97-9cce-51c3dce2a3c1.png)
