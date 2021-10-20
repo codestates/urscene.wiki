@@ -39,7 +39,7 @@
 
 
 ### 강석호
-- Position : back-end
+- Position : Back-end
 - Stack : React.js, styled-components, react-router-dom, axios
 <details>
 <summary> Work </summary> 
