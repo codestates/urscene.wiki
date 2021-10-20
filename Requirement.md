@@ -40,3 +40,4 @@
 
 ## Advanced
 - Typescript 사용
+- 회원가입시 인증 메일 발송
