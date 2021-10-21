@@ -93,7 +93,7 @@ docs: Add some codes
 
 - PR 제목
 ```
-[Client] / #88 / edit: readme
+[Client] / edit: readme
 ```
 - PR 본문
 - 아래 형식을 복사해 Github Pull Request 의 템플릿으로 지정 후 해당 본문은 삭제하시면 됩니다.
