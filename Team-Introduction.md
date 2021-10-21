@@ -9,6 +9,19 @@
 
 
 
+### 강석호
+- Position : Back-end
+- Stack : React.js, styled-components, react-router-dom, axios
+<details>
+<summary> Work </summary> 
+<div markdown="1">  
+1. 로그인모달 디자인 및 기능 
+2. 회원가입모달 디자인 및 기능 
+3. 마이페이지 -> 회원정보 수정 페이지 및 기능
+4. 랜딩페이지 수정
+</div>
+</details>
+
 ### 손연주
 - Position : Back-end
 - Stack : express, node.js, mongoose, mongoDB, mongoDB Atlas
@@ -38,23 +51,6 @@
 
 </div>
 </details>
-
-
-
-### 강석호
-- Position : Back-end
-- Stack : React.js, styled-components, react-router-dom, axios
-<details>
-<summary> Work </summary> 
-<div markdown="1">  
-1. 로그인모달 디자인 및 기능 
-2. 회원가입모달 디자인 및 기능 
-3. 마이페이지 -> 회원정보 수정 페이지 및 기능
-4. 랜딩페이지 수정
-</div>
-</details>
-
-
 
 
 ### 임송하
