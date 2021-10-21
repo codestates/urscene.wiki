@@ -61,3 +61,4 @@
 ![로그인 페이지 - PC 사이즈](https://user-images.githubusercontent.com/83868515/138099540-925d6fb7-c9a0-4b11-bf32-4820263a4b6d.png)
 
 ![회원정보 수정페이지 - PC 사이즈](https://user-images.githubusercontent.com/83868515/138099708-cf72f66a-77da-4e4b-9e00-468f5119bd0d.png)
+<img width="1440" alt="랜딩페이지 - PC 사이즈" src="https://user-images.githubusercontent.com/79240270/138219325-073c268b-c779-4f65-a5ea-9a9c234193f7.png">
