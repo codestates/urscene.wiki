@@ -51,7 +51,7 @@
 
 ![갤러리 클릭시 나타나는 페이지 - PC 사이즈](https://user-images.githubusercontent.com/83868515/138236634-f7ffe52d-6730-42e5-a218-06ebfb69d057.png)
 
-![갤러리 클릭시 나타나는 페이지 - PC 사이즈-1](https://user-images.githubusercontent.com/83868515/138099411-7f8c7a73-a0ce-4822-bc38-675c2496dab4.png)
+![갤러리 클릭시 나타나는 페이지 - PC 사이즈](https://user-images.githubusercontent.com/83868515/138236882-f001caaf-366a-4783-a632-3631144606ce.png)
 
 ![나의 장면(개별 사진) 업로드 페이지 - PC 사이즈](https://user-images.githubusercontent.com/83868515/138099491-b3612a72-461f-4624-b095-38fc5690a249.png)
 
