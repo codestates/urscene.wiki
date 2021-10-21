@@ -1,1 +1,1 @@
-[DB Schema](https://dbdiagram.io/d/616f67cc6239e14647788848)
+[DB Schema](https://www.notion.so/DB-f7577213755447d987a136c3345c1869)에서 확인할 수 있습니다.
