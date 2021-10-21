@@ -1,5 +1,5 @@
 ## Team Name
-AlzarTakkarsen
+AlzarTakkarsen (알잘딱깔센 : 알아서 잘 딱 깔끔하고 센스있게)
 
 <br>
 
