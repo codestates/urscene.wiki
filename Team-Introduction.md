@@ -1,3 +1,6 @@
+## Team Name
+알잘딱깔센
+
 ## Contributors
  
 |<img src="https://avatars.githubusercontent.com/u/79883861?v=4" width="200px" height="200px">|<img src="" width="200px" height="200px">|<img src="https://avatars.githubusercontent.com/u/79240270?v=4" width="200px" height="200px">| <img src="" width="200px" height="200px"> |
