@@ -1,5 +1,5 @@
 ## Team Name
-알잘딱깔센
+AlzarTakkarsen
 
 ## Contributors
  
