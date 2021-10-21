@@ -43,13 +43,13 @@
 
 ![검색페이지 - PC 사이즈](https://user-images.githubusercontent.com/83868515/138099442-775db5fc-ba99-45f2-b85a-9967387054e4.png)
 
-![나의 장면 상세 페이지 - PC 사이즈](https://user-images.githubusercontent.com/83868515/138108238-1eebf812-db0b-40c1-a336-6305814d78cb.png)
+![나의 장면 상세 페이지 - PC 사이즈](https://user-images.githubusercontent.com/83868515/138236538-aeeb06c9-3907-4f79-a9fd-3c766d7b4566.png)
 
 ![갤러리 작성 - PC 사이즈](https://user-images.githubusercontent.com/83868515/138099384-13af4cf6-33c7-4439-b4b1-c2f6d42471a6.png)
 
 ![유저 페이지 - 컬렉션 상세 - PC 사이즈](https://user-images.githubusercontent.com/83868515/138099600-652464f7-91d0-499f-bd9d-7a99bdd8a2c8.png)
 
-![갤러리 클릭시 나타나는 페이지 - PC 사이즈](https://user-images.githubusercontent.com/83868515/138099425-70c6c119-eee1-482f-bee8-5d8a26a98db9.png)
+![갤러리 클릭시 나타나는 페이지 - PC 사이즈](https://user-images.githubusercontent.com/83868515/138236634-f7ffe52d-6730-42e5-a218-06ebfb69d057.png)
 
 ![갤러리 클릭시 나타나는 페이지 - PC 사이즈-1](https://user-images.githubusercontent.com/83868515/138099411-7f8c7a73-a0ce-4822-bc38-675c2496dab4.png)
 
