@@ -17,39 +17,20 @@ AlzarTakkarsen (알잘딱깔센 : 알아서 잘 딱 깔끔하고 센스있게)
 <details>
 <summary> Work </summary> 
 <div markdown="1">  
-1. 로그인모달 디자인 및 기능 
-2. 회원가입모달 디자인 및 기능 
-3. 마이페이지 -> 회원정보 수정 페이지 및 기능
-4. 랜딩페이지 수정
+
 </div>
 </details>
 
 ### 손연주
 - Position : Back-end
-- Stack : express, node.js, mongoose, mongoDB, mongoDB Atlas
+- Stack : 
 <details>
 <summary> Work </summary> 
 <div markdown="1"> 
 
 ### Common 
-
-- API 문서 작성
-- BackEnd & 전체 SR 정리
-
 ### Server 
-
-+ Contributions
-  - 포스트 상태에 따른 status code 구상
-  - 새로운 포스트 게시 요청 구현
-  - 등록한 포스트 삭제 요청 구현
-  - 등록한 포스트 수정 요청 구현
-  - 개별 기고글 확인하는 정보 요청 구현
-  - 전체 기고글 정보 요청 구현
-
 ### DB 
-+ MongoDB Atlas 연결 : 개발용
-+ DB Schema 설계 
-+ DB Models 생성 
 
 </div>
 </details>
