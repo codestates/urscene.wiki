@@ -1,1 +1,2 @@
 ![유저플로우 (작성 중)](https://user-images.githubusercontent.com/83868515/138108565-48eee297-8430-49b6-8727-b99bf3614f2a.png)
+![Mind Map](https://user-images.githubusercontent.com/81817983/140760989-26bb13eb-74a3-4a3f-a748-0a912445fa02.jpg)
