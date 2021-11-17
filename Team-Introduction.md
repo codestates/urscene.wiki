@@ -7,7 +7,7 @@ AlzarTakkarsen (알잘딱깔센 : 알아서 잘 딱 깔끔하고 센스있게)
  
 |<img src="https://avatars.githubusercontent.com/u/81817983?v=4" width="200px" height="200px">|<img src="https://avatars.githubusercontent.com/u/79883861?v=4" width="200px" height="200px">|<img src="https://avatars.githubusercontent.com/u/79240270?v=4" width="200px" height="200px">| <img src="https://avatars.githubusercontent.com/u/83868515?v=4" width="200px" height="200px"> |
 | ----| ---- | ---- | ---- |
-|[kangseokho](https://github.com/kangseokho)|[usreon](https://github.com/kangseokho)| [dddttt000](https://github.com/dddttt000)|[LeeSangHeon](https://github.com/LeeSangHeon86) |
+|[kangseokho](https://github.com/kangseokho)|[usreon](https://github.com/usreon)| [dddttt000](https://github.com/dddttt000)|[LeeSangHeon](https://github.com/LeeSangHeon86) |
 
 <br>
 
