@@ -23,7 +23,8 @@ AlzarTakkarsen (알잘딱깔센 : 알아서 잘 딱 깔끔하고 센스있게)
 
 ### 손연주
 - Position : Back-end
-- Stack : NodeJs, Express, Axios, JWT, 0Auth, Mysql, Sequelize, Bcrypt, CryptoJS, AWS (EC2, LoadBalancer, CodePipeline, Certificate Manager, Route53)
+- Stack : NodeJs, Express, Axios, JWT, 0Auth, Mysql, Sequelize, Bcrypt, CryptoJS, 
+- AWS : EC2, LoadBalancer, CodePipeline, Certificate Manager, Route53
 <details>
 <summary> Work </summary> 
 <div markdown="1"> 
