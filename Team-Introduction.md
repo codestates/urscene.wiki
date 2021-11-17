@@ -44,19 +44,19 @@ AlzarTakkarsen (알잘딱깔센 : 알아서 잘 딱 깔끔하고 센스있게)
 
 ### Server 
   + Auth 
-     -
+     - ?
   + SignUp
-     - 
+     - ?
   + SignIn 
-     - 
+     - ?
   + SignOut
-     - 
+     - ?
   + Google Login
-     - 
+     - ?
   + MyPage
-     - 
+     - ?
   + My Gallery
-     - 
+     - ?
 
 
 ### DB 
