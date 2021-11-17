@@ -23,14 +23,44 @@ AlzarTakkarsen (알잘딱깔센 : 알아서 잘 딱 깔끔하고 센스있게)
 
 ### 손연주
 - Position : Back-end
-- Stack : 
+- Stack : NodeJs, Express, Axios, JWT, 0Auth, Mysql, Sequelize, Bcrypt, CryptoJS, AWS (EC2, LoadBalancer, CodePipeline, Certificate Manager, Route53)
 <details>
 <summary> Work </summary> 
 <div markdown="1"> 
 
 ### Common 
+  + 아이디어 구상
+  + 와이어프레임, 워크 플로우 작성
+  + 깃허브 프로젝트 레포지토리 관리
+
+### Deploy
+  + EC2 설정
+  + CodeBuild / CodeDeploy / CodePipeline 을 이용한 배포 자동화
+  + 도메인 구매 및 인증서 발급
+  + 서버 HTTPS 배포
+  + 환경변수 설정
+  + 배포 실시간 점검 및 디버깅
+
+
 ### Server 
+  + Auth 
+     -
+  + SignUp
+     - 
+  + SignIn 
+     - 
+  + SignOut
+     - 
+  + Google Login
+     - 
+  + MyPage
+     - 
+  + My Gallery
+     - 
+
+
 ### DB 
+  + DB Schema 설계
 
 </div>
 </details>
